@@ -1,0 +1,2365 @@
+[
+ {
+  "base_food_id": "rice_white",
+  "name_en": "White rice",
+  "name_ar": "أرز أبيض",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 365.0,
+  "protein_g": 7.1,
+  "carbs_g": 80.0,
+  "fat_g": 0.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169756",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "rice_white",
+  "name_en": "White rice",
+  "name_ar": "أرز أبيض",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 130.0,
+  "protein_g": 2.7,
+  "carbs_g": 28.2,
+  "fat_g": 0.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169757",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "rice_brown",
+  "name_en": "Brown rice",
+  "name_ar": "أرز بني",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 367.0,
+  "protein_g": 7.5,
+  "carbs_g": 76.2,
+  "fat_g": 3.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169703",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "rice_brown",
+  "name_en": "Brown rice",
+  "name_ar": "أرز بني",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 123.0,
+  "protein_g": 2.7,
+  "carbs_g": 25.6,
+  "fat_g": 1.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169704",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "pasta",
+  "name_en": "Pasta",
+  "name_ar": "مكرونة",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 371.0,
+  "protein_g": 13.0,
+  "carbs_g": 74.7,
+  "fat_g": 1.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169736",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "pasta",
+  "name_en": "Pasta",
+  "name_ar": "مكرونة",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 158.0,
+  "protein_g": 5.8,
+  "carbs_g": 30.9,
+  "fat_g": 0.9,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169737",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "bulgur",
+  "name_en": "Bulgur",
+  "name_ar": "برغل",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 342.0,
+  "protein_g": 12.3,
+  "carbs_g": 75.9,
+  "fat_g": 1.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170688",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "bulgur",
+  "name_en": "Bulgur",
+  "name_ar": "برغل",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 83.0,
+  "protein_g": 3.1,
+  "carbs_g": 18.6,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170287",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "couscous",
+  "name_en": "Couscous",
+  "name_ar": "كسكسي",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 376.0,
+  "protein_g": 12.8,
+  "carbs_g": 77.4,
+  "fat_g": 0.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169699",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "couscous",
+  "name_en": "Couscous",
+  "name_ar": "كسكسي",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 112.0,
+  "protein_g": 3.8,
+  "carbs_g": 23.2,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169700",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "lentils",
+  "name_en": "Lentils",
+  "name_ar": "عدس",
+  "category": "legumes",
+  "state": "raw",
+  "kcal_per_100g": 352.0,
+  "protein_g": 24.6,
+  "carbs_g": 63.4,
+  "fat_g": 1.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172420",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "lentils",
+  "name_en": "Lentils",
+  "name_ar": "عدس",
+  "category": "legumes",
+  "state": "cooked",
+  "kcal_per_100g": 116.0,
+  "protein_g": 9.0,
+  "carbs_g": 20.1,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172421",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "fava_beans",
+  "name_en": "Fava beans (ful)",
+  "name_ar": "فول",
+  "category": "legumes",
+  "state": "raw",
+  "kcal_per_100g": 341.0,
+  "protein_g": 26.1,
+  "carbs_g": 58.3,
+  "fat_g": 1.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 175205",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "fava_beans",
+  "name_en": "Fava beans (ful)",
+  "name_ar": "فول",
+  "category": "legumes",
+  "state": "cooked",
+  "kcal_per_100g": 110.0,
+  "protein_g": 7.6,
+  "carbs_g": 19.6,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173753",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "chickpeas",
+  "name_en": "Chickpeas",
+  "name_ar": "حمص حب",
+  "category": "legumes",
+  "state": "raw",
+  "kcal_per_100g": 378.0,
+  "protein_g": 20.5,
+  "carbs_g": 63.0,
+  "fat_g": 6.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173756",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "chickpeas",
+  "name_en": "Chickpeas",
+  "name_ar": "حمص حب",
+  "category": "legumes",
+  "state": "cooked",
+  "kcal_per_100g": 164.0,
+  "protein_g": 8.9,
+  "carbs_g": 27.4,
+  "fat_g": 2.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173757",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "kidney_beans",
+  "name_en": "Kidney beans",
+  "name_ar": "فاصوليا حمراء",
+  "category": "legumes",
+  "state": "raw",
+  "kcal_per_100g": 333.0,
+  "protein_g": 23.6,
+  "carbs_g": 60.0,
+  "fat_g": 0.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 175193",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "kidney_beans",
+  "name_en": "Kidney beans",
+  "name_ar": "فاصوليا حمراء",
+  "category": "legumes",
+  "state": "cooked",
+  "kcal_per_100g": 127.0,
+  "protein_g": 8.7,
+  "carbs_g": 22.8,
+  "fat_g": 0.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173740",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 160
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 80
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_breast",
+  "name_en": "Chicken breast",
+  "name_ar": "صدر دجاج",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 120.0,
+  "protein_g": 22.5,
+  "carbs_g": 0.0,
+  "fat_g": 2.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171077",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_breast",
+  "name_en": "Chicken breast",
+  "name_ar": "صدر دجاج",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 165.0,
+  "protein_g": 31.0,
+  "carbs_g": 0.0,
+  "fat_g": 3.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171477",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_thigh",
+  "name_en": "Chicken thigh",
+  "name_ar": "ورك دجاج",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 121.0,
+  "protein_g": 19.7,
+  "carbs_g": 0.0,
+  "fat_g": 4.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173627",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_thigh",
+  "name_en": "Chicken thigh",
+  "name_ar": "ورك دجاج",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 179.0,
+  "protein_g": 24.8,
+  "carbs_g": 0.0,
+  "fat_g": 8.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172388",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_mince_lean",
+  "name_en": "Minced beef (10% fat)",
+  "name_ar": "لحم مفروم قليل الدهن",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 176.0,
+  "protein_g": 20.0,
+  "carbs_g": 0.0,
+  "fat_g": 10.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174030",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_mince_lean",
+  "name_en": "Minced beef (10% fat)",
+  "name_ar": "لحم مفروم قليل الدهن",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 217.0,
+  "protein_g": 26.1,
+  "carbs_g": 0.0,
+  "fat_g": 11.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174031",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_mince",
+  "name_en": "Minced beef (15% fat)",
+  "name_ar": "لحم مفروم",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 215.0,
+  "protein_g": 18.6,
+  "carbs_g": 0.0,
+  "fat_g": 15.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171796",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_mince",
+  "name_en": "Minced beef (15% fat)",
+  "name_ar": "لحم مفروم",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 250.0,
+  "protein_g": 25.9,
+  "carbs_g": 0.0,
+  "fat_g": 15.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174032",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "lamb_leg",
+  "name_en": "Lamb leg",
+  "name_ar": "فخذ ضأن",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 230.0,
+  "protein_g": 17.9,
+  "carbs_g": 0.0,
+  "fat_g": 17.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174311",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "lamb_leg",
+  "name_en": "Lamb leg",
+  "name_ar": "فخذ ضأن",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 191.0,
+  "protein_g": 28.3,
+  "carbs_g": 0.0,
+  "fat_g": 7.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174314",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_liver",
+  "name_en": "Beef liver",
+  "name_ar": "كبدة بقري",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 135.0,
+  "protein_g": 20.4,
+  "carbs_g": 3.9,
+  "fat_g": 3.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169451",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "beef_liver",
+  "name_en": "Beef liver",
+  "name_ar": "كبدة بقري",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 175.0,
+  "protein_g": 26.5,
+  "carbs_g": 5.2,
+  "fat_g": 4.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168627",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_liver",
+  "name_en": "Chicken liver",
+  "name_ar": "كبدة دجاج",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 119.0,
+  "protein_g": 16.9,
+  "carbs_g": 0.7,
+  "fat_g": 4.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171060",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "chicken_liver",
+  "name_en": "Chicken liver",
+  "name_ar": "كبدة دجاج",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 172.0,
+  "protein_g": 25.8,
+  "carbs_g": 1.1,
+  "fat_g": 6.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174491",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "tilapia",
+  "name_en": "Tilapia",
+  "name_ar": "سمك بلطي",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 96.0,
+  "protein_g": 20.1,
+  "carbs_g": 0.0,
+  "fat_g": 1.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 175176",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "tilapia",
+  "name_en": "Tilapia",
+  "name_ar": "سمك بلطي",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 128.0,
+  "protein_g": 26.1,
+  "carbs_g": 0.0,
+  "fat_g": 2.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 175177",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "shrimp",
+  "name_en": "Shrimp",
+  "name_ar": "جمبري",
+  "category": "protein",
+  "state": "raw",
+  "kcal_per_100g": 71.0,
+  "protein_g": 13.6,
+  "carbs_g": 0.9,
+  "fat_g": 1.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174210",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "shrimp",
+  "name_en": "Shrimp",
+  "name_ar": "جمبري",
+  "category": "protein",
+  "state": "cooked",
+  "kcal_per_100g": 119.0,
+  "protein_g": 22.8,
+  "carbs_g": 1.5,
+  "fat_g": 1.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171971",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "potato",
+  "name_en": "Potato",
+  "name_ar": "بطاطس",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 77.0,
+  "protein_g": 2.0,
+  "carbs_g": 17.5,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170026",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "potato",
+  "name_en": "Potato",
+  "name_ar": "بطاطس",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 86.0,
+  "protein_g": 1.7,
+  "carbs_g": 20.0,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170440",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "sweet_potato",
+  "name_en": "Sweet potato",
+  "name_ar": "بطاطا",
+  "category": "grains",
+  "state": "raw",
+  "kcal_per_100g": 86.0,
+  "protein_g": 1.6,
+  "carbs_g": 20.1,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168482",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "sweet_potato",
+  "name_en": "Sweet potato",
+  "name_ar": "بطاطا",
+  "category": "grains",
+  "state": "cooked",
+  "kcal_per_100g": 76.0,
+  "protein_g": 1.4,
+  "carbs_g": 17.7,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168484",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "Small piece",
+    "label_ar": "قطعة صغيرة",
+    "grams": 100
+   },
+   {
+    "label_en": "Large piece",
+    "label_ar": "قطعة كبيرة",
+    "grams": 200
+   }
+  ]
+ },
+ {
+  "base_food_id": "molokhia",
+  "name_en": "Molokhia",
+  "name_ar": "ملوخية",
+  "category": "vegetables",
+  "state": "raw",
+  "kcal_per_100g": 34.0,
+  "protein_g": 4.7,
+  "carbs_g": 5.8,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168419",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "molokhia",
+  "name_en": "Molokhia",
+  "name_ar": "ملوخية",
+  "category": "vegetables",
+  "state": "cooked",
+  "kcal_per_100g": 37.0,
+  "protein_g": 3.7,
+  "carbs_g": 7.3,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168420",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "okra",
+  "name_en": "Okra",
+  "name_ar": "بامية",
+  "category": "vegetables",
+  "state": "raw",
+  "kcal_per_100g": 33.0,
+  "protein_g": 1.9,
+  "carbs_g": 7.5,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169260",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "okra",
+  "name_en": "Okra",
+  "name_ar": "بامية",
+  "category": "vegetables",
+  "state": "cooked",
+  "kcal_per_100g": 22.0,
+  "protein_g": 1.9,
+  "carbs_g": 4.5,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169261",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "egg_boiled",
+  "name_en": "Egg (boiled)",
+  "name_ar": "بيض مسلوق",
+  "category": "protein",
+  "state": "na",
+  "kcal_per_100g": 155.0,
+  "protein_g": 12.6,
+  "carbs_g": 1.1,
+  "fat_g": 10.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173424",
+  "adjust_type": "unit",
+  "unit_grams": 50,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 egg",
+    "label_ar": "بيضة",
+    "grams": 50
+   }
+  ]
+ },
+ {
+  "base_food_id": "egg_fried",
+  "name_en": "Egg (fried)",
+  "name_ar": "بيض مقلي",
+  "category": "protein",
+  "state": "na",
+  "kcal_per_100g": 196.0,
+  "protein_g": 13.6,
+  "carbs_g": 0.8,
+  "fat_g": 14.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173423",
+  "adjust_type": "unit",
+  "unit_grams": 46,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 egg",
+    "label_ar": "بيضة",
+    "grams": 46
+   }
+  ]
+ },
+ {
+  "base_food_id": "tuna",
+  "name_en": "Tuna (canned in water)",
+  "name_ar": "تونة في الماء",
+  "category": "protein",
+  "state": "na",
+  "kcal_per_100g": 86.0,
+  "protein_g": 19.4,
+  "carbs_g": 0.0,
+  "fat_g": 1.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173709",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 can (drained)",
+    "label_ar": "علبة مصفاة",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "oats",
+  "name_en": "Oats (dry)",
+  "name_ar": "شوفان",
+  "category": "grains",
+  "state": "na",
+  "kcal_per_100g": 379.0,
+  "protein_g": 13.2,
+  "carbs_g": 67.7,
+  "fat_g": 6.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173904",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "bread_pita",
+  "name_en": "Pita bread (white)",
+  "name_ar": "خبز أبيض (شامي)",
+  "category": "bread",
+  "state": "na",
+  "kcal_per_100g": 275.0,
+  "protein_g": 9.1,
+  "carbs_g": 55.7,
+  "fat_g": 1.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174915",
+  "adjust_type": "unit",
+  "unit_grams": 60,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 loaf",
+    "label_ar": "رغيف",
+    "grams": 60
+   }
+  ]
+ },
+ {
+  "base_food_id": "bread_baladi",
+  "name_en": "Whole-wheat pita (baladi)",
+  "name_ar": "خبز بلدي",
+  "category": "bread",
+  "state": "na",
+  "kcal_per_100g": 262.0,
+  "protein_g": 9.8,
+  "carbs_g": 55.9,
+  "fat_g": 1.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174916",
+  "adjust_type": "unit",
+  "unit_grams": 64,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 loaf",
+    "label_ar": "رغيف",
+    "grams": 64
+   }
+  ]
+ },
+ {
+  "base_food_id": "bread_toast",
+  "name_en": "Whole-wheat toast",
+  "name_ar": "توست أسمر",
+  "category": "bread",
+  "state": "na",
+  "kcal_per_100g": 252.0,
+  "protein_g": 12.4,
+  "carbs_g": 42.7,
+  "fat_g": 3.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172688",
+  "adjust_type": "unit",
+  "unit_grams": 32,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 slice",
+    "label_ar": "شريحة",
+    "grams": 32
+   }
+  ]
+ },
+ {
+  "base_food_id": "bread_fino",
+  "name_en": "Fino / French bread",
+  "name_ar": "عيش فينو",
+  "category": "bread",
+  "state": "na",
+  "kcal_per_100g": 272.0,
+  "protein_g": 10.8,
+  "carbs_g": 51.9,
+  "fat_g": 2.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172675",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 slice",
+    "label_ar": "شريحة",
+    "grams": 32
+   }
+  ]
+ },
+ {
+  "base_food_id": "feta",
+  "name_en": "Feta cheese",
+  "name_ar": "جبنة فيتا",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 265.0,
+  "protein_g": 14.2,
+  "carbs_g": 3.9,
+  "fat_g": 21.5,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173420",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "cottage",
+  "name_en": "Cottage cheese (2%)",
+  "name_ar": "جبنة قريش",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 81.0,
+  "protein_g": 10.4,
+  "carbs_g": 4.8,
+  "fat_g": 2.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172182",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "white_cheese",
+  "name_en": "White cheese",
+  "name_ar": "جبنة بيضاء",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 310.0,
+  "protein_g": 20.4,
+  "carbs_g": 2.5,
+  "fat_g": 24.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172224",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "yogurt",
+  "name_en": "Yogurt (whole milk)",
+  "name_ar": "زبادي كامل الدسم",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 61.0,
+  "protein_g": 3.5,
+  "carbs_g": 4.7,
+  "fat_g": 3.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171284",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "yogurt_greek",
+  "name_en": "Greek yogurt (nonfat)",
+  "name_ar": "زبادي يوناني خالي الدسم",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 59.0,
+  "protein_g": 10.2,
+  "carbs_g": 3.6,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170894",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "milk_whole",
+  "name_en": "Milk (whole)",
+  "name_ar": "لبن كامل الدسم",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 61.0,
+  "protein_g": 3.1,
+  "carbs_g": 4.8,
+  "fat_g": 3.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171265",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "milk_low",
+  "name_en": "Milk (1% fat)",
+  "name_ar": "لبن قليل الدسم",
+  "category": "dairy",
+  "state": "na",
+  "kcal_per_100g": 42.0,
+  "protein_g": 3.4,
+  "carbs_g": 5.0,
+  "fat_g": 1.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170872",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "banana",
+  "name_en": "Banana",
+  "name_ar": "موز",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 89.0,
+  "protein_g": 1.1,
+  "carbs_g": 22.8,
+  "fat_g": 0.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173944",
+  "adjust_type": "unit",
+  "unit_grams": 118,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 118
+   }
+  ]
+ },
+ {
+  "base_food_id": "apple",
+  "name_en": "Apple",
+  "name_ar": "تفاح",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 52.0,
+  "protein_g": 0.3,
+  "carbs_g": 13.8,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171688",
+  "adjust_type": "unit",
+  "unit_grams": 180,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 180
+   }
+  ]
+ },
+ {
+  "base_food_id": "orange",
+  "name_en": "Orange",
+  "name_ar": "برتقال",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 47.0,
+  "protein_g": 0.9,
+  "carbs_g": 11.8,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169097",
+  "adjust_type": "unit",
+  "unit_grams": 130,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 130
+   }
+  ]
+ },
+ {
+  "base_food_id": "guava",
+  "name_en": "Guava",
+  "name_ar": "جوافة",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 68.0,
+  "protein_g": 2.5,
+  "carbs_g": 14.3,
+  "fat_g": 0.9,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173044",
+  "adjust_type": "unit",
+  "unit_grams": 55,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 55
+   }
+  ]
+ },
+ {
+  "base_food_id": "date_medjool",
+  "name_en": "Date (Medjool)",
+  "name_ar": "تمر مجدول",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 277.0,
+  "protein_g": 1.8,
+  "carbs_g": 75.0,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168191",
+  "adjust_type": "unit",
+  "unit_grams": 24,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 24
+   }
+  ]
+ },
+ {
+  "base_food_id": "date_dry",
+  "name_en": "Date (Deglet Noor)",
+  "name_ar": "تمر",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 282.0,
+  "protein_g": 2.5,
+  "carbs_g": 75.0,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171726",
+  "adjust_type": "unit",
+  "unit_grams": 8,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 8
+   }
+  ]
+ },
+ {
+  "base_food_id": "mango",
+  "name_en": "Mango",
+  "name_ar": "مانجو",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 60.0,
+  "protein_g": 0.8,
+  "carbs_g": 15.0,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169910",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "watermelon",
+  "name_en": "Watermelon",
+  "name_ar": "بطيخ",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 30.0,
+  "protein_g": 0.6,
+  "carbs_g": 7.5,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 167765",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 50,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "grapes",
+  "name_en": "Grapes",
+  "name_ar": "عنب",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 69.0,
+  "protein_g": 0.7,
+  "carbs_g": 18.1,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174683",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 20,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "strawberries",
+  "name_en": "Strawberries",
+  "name_ar": "فراولة",
+  "category": "fruit",
+  "state": "na",
+  "kcal_per_100g": 32.0,
+  "protein_g": 0.7,
+  "carbs_g": 7.7,
+  "fat_g": 0.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 167762",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "cucumber",
+  "name_en": "Cucumber",
+  "name_ar": "خيار",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 15.0,
+  "protein_g": 0.7,
+  "carbs_g": 3.6,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168409",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "tomato",
+  "name_en": "Tomato",
+  "name_ar": "طماطم",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 18.0,
+  "protein_g": 0.9,
+  "carbs_g": 3.9,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170457",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "onion",
+  "name_en": "Onion",
+  "name_ar": "بصل",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 40.0,
+  "protein_g": 1.1,
+  "carbs_g": 9.3,
+  "fat_g": 0.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170000",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "lettuce",
+  "name_en": "Lettuce",
+  "name_ar": "خس",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 17.0,
+  "protein_g": 1.2,
+  "carbs_g": 3.3,
+  "fat_g": 0.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169247",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "spinach",
+  "name_en": "Spinach (raw)",
+  "name_ar": "سبانخ",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 23.0,
+  "protein_g": 2.9,
+  "carbs_g": 3.6,
+  "fat_g": 0.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 168462",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "eggplant",
+  "name_en": "Eggplant (raw)",
+  "name_ar": "باذنجان",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 25.0,
+  "protein_g": 1.0,
+  "carbs_g": 5.9,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169228",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "zucchini",
+  "name_en": "Zucchini (raw)",
+  "name_ar": "كوسة",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 17.0,
+  "protein_g": 1.2,
+  "carbs_g": 3.1,
+  "fat_g": 0.3,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169291",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "carrot",
+  "name_en": "Carrot",
+  "name_ar": "جزر",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 41.0,
+  "protein_g": 0.9,
+  "carbs_g": 9.6,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170393",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "green_pepper",
+  "name_en": "Green pepper",
+  "name_ar": "فلفل أخضر",
+  "category": "vegetables",
+  "state": "na",
+  "kcal_per_100g": 20.0,
+  "protein_g": 0.9,
+  "carbs_g": 4.6,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170427",
+  "adjust_type": "fixed",
+  "unit_grams": null,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 150
+   }
+  ]
+ },
+ {
+  "base_food_id": "olive_oil",
+  "name_en": "Olive oil",
+  "name_ar": "زيت زيتون",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 884.0,
+  "protein_g": 0.0,
+  "carbs_g": 0.0,
+  "fat_g": 100.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171413",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "corn_oil",
+  "name_en": "Corn and canola oil",
+  "name_ar": "زيت ذرة",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 884.0,
+  "protein_g": 0.0,
+  "carbs_g": 0.0,
+  "fat_g": 100.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169867",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "butter",
+  "name_en": "Butter",
+  "name_ar": "زبدة",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 717.0,
+  "protein_g": 0.8,
+  "carbs_g": 0.1,
+  "fat_g": 81.1,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173430",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "ghee",
+  "name_en": "Ghee",
+  "name_ar": "سمن بلدي",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 900.0,
+  "protein_g": 0.0,
+  "carbs_g": 0.0,
+  "fat_g": 100.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 171314",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "tahini",
+  "name_en": "Tahini",
+  "name_ar": "طحينة",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 595.0,
+  "protein_g": 17.0,
+  "carbs_g": 21.2,
+  "fat_g": 53.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170189",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "peanut_butter",
+  "name_en": "Peanut butter",
+  "name_ar": "زبدة فول سوداني",
+  "category": "fats",
+  "state": "na",
+  "kcal_per_100g": 598.0,
+  "protein_g": 22.2,
+  "carbs_g": 22.3,
+  "fat_g": 51.4,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172470",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "almonds",
+  "name_en": "Almonds",
+  "name_ar": "لوز",
+  "category": "snacks",
+  "state": "na",
+  "kcal_per_100g": 579.0,
+  "protein_g": 21.1,
+  "carbs_g": 21.6,
+  "fat_g": 49.9,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170567",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 handful",
+    "label_ar": "حفنة",
+    "grams": 30
+   }
+  ]
+ },
+ {
+  "base_food_id": "walnuts",
+  "name_en": "Walnuts",
+  "name_ar": "عين الجمل",
+  "category": "snacks",
+  "state": "na",
+  "kcal_per_100g": 654.0,
+  "protein_g": 15.2,
+  "carbs_g": 13.7,
+  "fat_g": 65.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170187",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 handful",
+    "label_ar": "حفنة",
+    "grams": 30
+   }
+  ]
+ },
+ {
+  "base_food_id": "peanuts",
+  "name_en": "Peanuts (roasted)",
+  "name_ar": "فول سوداني",
+  "category": "snacks",
+  "state": "na",
+  "kcal_per_100g": 587.0,
+  "protein_g": 24.4,
+  "carbs_g": 21.3,
+  "fat_g": 49.7,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 173806",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 handful",
+    "label_ar": "حفنة",
+    "grams": 30
+   }
+  ]
+ },
+ {
+  "base_food_id": "honey",
+  "name_en": "Honey",
+  "name_ar": "عسل نحل",
+  "category": "sweets",
+  "state": "na",
+  "kcal_per_100g": 304.0,
+  "protein_g": 0.3,
+  "carbs_g": 82.4,
+  "fat_g": 0.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169640",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "sugar",
+  "name_en": "Sugar",
+  "name_ar": "سكر",
+  "category": "sweets",
+  "state": "na",
+  "kcal_per_100g": 387.0,
+  "protein_g": 0.0,
+  "carbs_g": 100.0,
+  "fat_g": 0.0,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169655",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "dark_chocolate",
+  "name_en": "Dark chocolate (70%+)",
+  "name_ar": "شوكولاتة داكنة",
+  "category": "sweets",
+  "state": "na",
+  "kcal_per_100g": 598.0,
+  "protein_g": 7.8,
+  "carbs_g": 45.9,
+  "fat_g": 42.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 170273",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 5,
+  "common_portions": [
+   {
+    "label_en": "1 handful",
+    "label_ar": "حفنة",
+    "grams": 30
+   }
+  ]
+ },
+ {
+  "base_food_id": "hummus",
+  "name_en": "Hummus",
+  "name_ar": "حمص بالطحينة",
+  "category": "dishes",
+  "state": "na",
+  "kcal_per_100g": 177.0,
+  "protein_g": 4.9,
+  "carbs_g": 20.1,
+  "fat_g": 8.6,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172454",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 10,
+  "common_portions": [
+   {
+    "label_en": "1 tablespoon",
+    "label_ar": "ملعقة كبيرة",
+    "grams": 15
+   },
+   {
+    "label_en": "1 teaspoon",
+    "label_ar": "ملعقة صغيرة",
+    "grams": 5
+   }
+  ]
+ },
+ {
+  "base_food_id": "falafel",
+  "name_en": "Falafel (chickpea)",
+  "name_ar": "فلافل",
+  "category": "dishes",
+  "state": "na",
+  "kcal_per_100g": 333.0,
+  "protein_g": 13.3,
+  "carbs_g": 31.8,
+  "fat_g": 17.8,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 172455",
+  "adjust_type": "unit",
+  "unit_grams": 17,
+  "step_grams": null,
+  "common_portions": [
+   {
+    "label_en": "1 piece",
+    "label_ar": "حبة",
+    "grams": 17
+   }
+  ]
+ },
+ {
+  "base_food_id": "orange_juice",
+  "name_en": "Orange juice (fresh)",
+  "name_ar": "عصير برتقال",
+  "category": "drinks",
+  "state": "na",
+  "kcal_per_100g": 45.0,
+  "protein_g": 0.7,
+  "carbs_g": 10.4,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 169098",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ },
+ {
+  "base_food_id": "cola",
+  "name_en": "Cola",
+  "name_ar": "كولا",
+  "category": "drinks",
+  "state": "na",
+  "kcal_per_100g": 42.0,
+  "protein_g": 0.0,
+  "carbs_g": 10.4,
+  "fat_g": 0.2,
+  "source": "USDA FoodData Central SR Legacy (2018-04), FDC 174852",
+  "adjust_type": "scalable",
+  "unit_grams": null,
+  "step_grams": 25,
+  "common_portions": [
+   {
+    "label_en": "1 cup",
+    "label_ar": "كوب",
+    "grams": 240
+   },
+   {
+    "label_en": "Half cup",
+    "label_ar": "نصف كوب",
+    "grams": 120
+   }
+  ]
+ }
+]
